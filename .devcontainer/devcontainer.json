@@ -1,0 +1,17 @@
+{
+  "name": "SED · Plataforma POC",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:22",
+  "forwardPorts": [3000],
+  "portsAttributes": {
+    "3000": {
+      "label": "SED en línea",
+      "onAutoForward": "openBrowser"
+    }
+  },
+  "postAttachCommand": "node --experimental-sqlite server/index.js",
+  "customizations": {
+    "vscode": {
+      "extensions": []
+    }
+  }
+}

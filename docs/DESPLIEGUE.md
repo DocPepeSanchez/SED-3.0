@@ -7,6 +7,26 @@ La plataforma no tiene dependencias externas y se puebla sola al arrancar, así 
 
 ---
 
+## ¿Se puede directamente en GitHub?
+
+- **GitHub Pages: NO.** Solo publica páginas estáticas; no puede ejecutar el servidor ni la base de datos del SED.
+- **GitHub Codespaces: SÍ (temporal).** Enciende la plataforma y te da una URL pública mientras el Codespace
+  esté activo. Perfecto para **mostrar o probar**; no para dejarla encendida 24/7.
+
+### Opción rápida — GitHub Codespaces (verla en línea desde GitHub)
+
+1. En GitHub, abre el repositorio `DocPepeSanchez/SED-3.0` y cambia a la rama `claude/confident-planck-XSSOZ`.
+2. Pulsa el botón verde **Code → pestaña Codespaces → Create codespace**.
+3. Espera a que cargue (1–2 min). Gracias al archivo `.devcontainer`, la plataforma **arranca sola** en el puerto 3000.
+4. Aparecerá un aviso para **abrir en el navegador**. La primera vez, la URL es privada:
+   ve a la pestaña **Ports (Puertos)**, clic derecho sobre el puerto **3000 → Port Visibility → Public**.
+5. Copia la URL del puerto 3000 (algo como `https://xxxx-3000.app.github.dev`): esa es tu plataforma en línea.
+
+> Límite: el Codespace se detiene tras un rato de inactividad y la dirección deja de funcionar hasta
+> que lo vuelvas a encender. El plan gratuito incluye decenas de horas al mes. Para algo permanente, usa Render (abajo).
+
+---
+
 ## Opción A — Render.com (recomendada: gratis y sin instalar nada)
 
 Render conecta directamente con tu repositorio de GitHub y publica la app con unos clics.
