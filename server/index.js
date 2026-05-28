@@ -3,7 +3,8 @@ import http from 'node:http';
 import { readFile, stat } from 'node:fs/promises';
 import { join, normalize, extname } from 'node:path';
 import { config } from './config.js';
-import { initSchema } from './db/connection.js';
+import { initSchema, getDb } from './db/connection.js';
+import { seedDatabase } from './db/seed.js';
 import { sendError, sendJson } from './lib/http.js';
 import { requireAuth } from './middleware/auth.js';
 
@@ -14,6 +15,22 @@ import * as reports from './routes/reports.js';
 import * as catalog from './routes/catalog.js';
 
 initSchema();
+
+// Auto-seed en el primer arranque (clave para hosting con disco efímero).
+// Si la base está vacía, se puebla con los datos de demostración del POC.
+try {
+  const empty = getDb().prepare('SELECT COUNT(*) AS n FROM roles').get().n === 0;
+  if (empty) {
+    const r = seedDatabase();
+    if (r) {
+      console.log('  · Base poblada automáticamente (datos de demostración).');
+      console.log('  · Admin: admin / sed.2024');
+      console.log('  · Tokens demo:', r.demoTokens.map((t) => t.token).join(', '));
+    }
+  }
+} catch (e) {
+  console.error('Aviso: no se pudo auto-poblar la base:', e.message);
+}
 
 // ---- Definición de rutas: [método, patrón, handler] ----
 const routes = [

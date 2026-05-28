@@ -1,0 +1,31 @@
+# Blueprint de despliegue para Render.com.
+# Render leerá este archivo y creará el servicio web automáticamente al conectar el repositorio.
+#
+# NOTA: el plan gratuito (free) no incluye disco persistente. La base SQLite se reconstruye
+# (auto-seed) en cada arranque. Para conservar los datos entre reinicios, cambia "plan" a
+# "starter" y descomenta el bloque "disk" + la variable SED_DB (ver docs/DESPLIEGUE.md).
+services:
+  - type: web
+    name: sed-yucatan
+    runtime: node
+    plan: free
+    region: oregon
+    buildCommand: npm install
+    startCommand: node --experimental-sqlite server/index.js
+    healthCheckPath: /
+    autoDeploy: true
+    envVars:
+      - key: NODE_VERSION
+        value: 22.22.2
+      - key: NODE_ENV
+        value: production
+      # Secreto de firma de sesiones, generado por Render de forma segura.
+      - key: SED_JWT_SECRET
+        generateValue: true
+      # --- Persistencia opcional (requiere plan de pago) ---
+      # - key: SED_DB
+      #   value: /var/data/sed.db
+    # disk:
+    #   name: sed-data
+    #   mountPath: /var/data
+    #   sizeGB: 1

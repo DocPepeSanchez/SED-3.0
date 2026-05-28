@@ -7,26 +7,24 @@ import { uuid, nowIso, readableToken } from '../lib/crypto-util.js';
 import { hashPassword } from '../lib/password.js';
 import { appendAudit } from '../lib/audit.js';
 
-const RESET = process.argv.includes('--reset');
-
-if (RESET) {
-  for (const ext of ['', '-wal', '-shm']) {
-    const p = config.dbPath + ext;
-    if (existsSync(p)) rmSync(p);
+// Puebla la base de datos. Idempotente: si ya hay datos y reset=false, no hace nada.
+// Reutilizable desde la CLI y desde el arranque del servidor (auto-seed en hosting).
+export function seedDatabase({ reset = false } = {}) {
+  if (reset) {
+    for (const ext of ['', '-wal', '-shm']) {
+      const p = config.dbPath + ext;
+      if (existsSync(p)) rmSync(p);
+    }
+    console.log('· Base de datos reiniciada.');
   }
-  console.log('· Base de datos reiniciada.');
-}
 
-initSchema();
-const db = getDb();
+  initSchema();
+  const db = getDb();
 
-const count = (t) => db.prepare(`SELECT COUNT(*) AS n FROM ${t}`).get().n;
-if (count('roles') > 0 && !RESET) {
-  console.log('· La base ya contiene datos. Usa "npm run reset" para reconstruir. Abortando seed.');
-  process.exit(0);
-}
-
-const tx = () => {
+  const count = (t) => db.prepare(`SELECT COUNT(*) AS n FROM ${t}`).get().n;
+  if (count('roles') > 0 && !reset) {
+    return null; // ya poblada
+  }
   // Roles
   const insRole = db.prepare('INSERT OR IGNORE INTO roles (id, name, active_poc, description) VALUES (?,?,?,?)');
   for (const r of ROLES) insRole.run(r.id, r.name, r.active_poc, r.description);
@@ -176,12 +174,19 @@ const tx = () => {
   appendAudit({ actorId: adminId, eventType: 'SEED_COMPLETED', detail: { items: idsA.length + itemsB.length, instrument: instId } });
 
   return { demoTokens, instId };
-};
+}
 
-const { demoTokens } = tx();
-
-console.log('\n  ✔ Seed completado.\n');
-console.log('  Admin piloto →  usuario: admin   contraseña: sed.2024');
-console.log('  Tokens de estudiantes demo:');
-for (const t of demoTokens) console.log(`    · ${t.label}: ${t.token}`);
-console.log('\n  Inicia la plataforma con:  npm start\n');
+// Ejecución como script de línea de comandos (npm run seed / npm run reset).
+const isCli = process.argv[1] && process.argv[1].endsWith('seed.js');
+if (isCli) {
+  const result = seedDatabase({ reset: process.argv.includes('--reset') });
+  if (!result) {
+    console.log('· La base ya contiene datos. Usa "npm run reset" para reconstruir.');
+  } else {
+    console.log('\n  ✔ Seed completado.\n');
+    console.log('  Admin piloto →  usuario: admin   contraseña: sed.2024');
+    console.log('  Tokens de estudiantes demo:');
+    for (const t of result.demoTokens) console.log(`    · ${t.label}: ${t.token}`);
+    console.log('\n  Inicia la plataforma con:  npm start\n');
+  }
+}
