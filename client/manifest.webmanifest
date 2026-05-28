@@ -1,0 +1,13 @@
+{
+  "name": "SED · Evaluación Adaptativa Multi-Etapa",
+  "short_name": "SED",
+  "description": "Plataforma POC del Sistema de Evaluación Adaptativa Multi-Etapa. Renacimiento Maya / Yucatán 2024–2030.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#EFEDEA",
+  "theme_color": "#970E48",
+  "lang": "es-MX",
+  "icons": [
+    { "src": "/assets/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}

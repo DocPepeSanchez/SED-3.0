@@ -1,0 +1,28 @@
+{
+  "name": "sed-plataforma",
+  "version": "1.0.0",
+  "description": "SED — Sistema de Evaluación Adaptativa Multi-Etapa · Plataforma POC (Etapa 1). Renacimiento Maya / Yucatán 2024–2030.",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "scripts": {
+    "start": "node --experimental-sqlite server/index.js",
+    "seed": "node --experimental-sqlite server/db/seed.js",
+    "reset": "node --experimental-sqlite server/db/seed.js --reset",
+    "dev": "node --experimental-sqlite --watch server/index.js"
+  },
+  "keywords": [
+    "evaluacion-adaptativa",
+    "MST",
+    "offline-first",
+    "WCAG-2.2-AA",
+    "RBAC",
+    "Yucatan",
+    "CEEEY",
+    "SEGEY"
+  ],
+  "author": "Equipo técnico SED",
+  "license": "UNLICENSED"
+}

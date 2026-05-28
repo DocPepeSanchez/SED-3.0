@@ -1,0 +1,218 @@
+/* =====================================================================
+   SED · Componentes y maquetación institucional
+   ===================================================================== */
+
+/* ---------- Estructura general ---------- */
+#app { min-height: 100vh; display: flex; flex-direction: column; }
+.container { width: 100%; max-width: var(--maxw); margin: 0 auto; padding: 0 20px; }
+main { flex: 1 0 auto; padding: 28px 0 56px; }
+
+/* Salto de contenido (accesibilidad por teclado) */
+.skip-link {
+  position: absolute; left: -999px; top: 8px; z-index: 1000;
+  background: var(--berry); color: #fff; padding: 10px 16px; border-radius: var(--radius-sm);
+}
+.skip-link:focus { left: 12px; }
+
+/* ---------- Barra superior berry (elemento de marca) ---------- */
+.topbar {
+  background: var(--berry);
+  color: #fff;
+  border-bottom: 3px solid var(--gold);   /* línea dorada decorativa */
+  position: sticky; top: 0; z-index: 50;
+  box-shadow: var(--shadow);
+}
+.topbar__inner {
+  max-width: var(--maxw); margin: 0 auto; padding: 0 20px;
+  min-height: var(--bar-h); display: flex; align-items: center; gap: 16px;
+}
+.brand-mark { display: flex; align-items: center; gap: 12px; text-decoration: none; color: #fff; }
+.brand-mark__logo {
+  width: 40px; height: 40px; flex: none; border-radius: 8px;
+  background: #fff; display: grid; place-items: center;
+}
+.brand-mark__title { font-weight: 700; font-size: 1.12rem; letter-spacing: .2px; }
+.brand-mark__sub { font-size: .72rem; opacity: .85; font-weight: 400; }
+.topbar nav { margin-left: auto; display: flex; gap: 4px; align-items: center; flex-wrap: wrap; }
+.topbar nav a {
+  color: #fff; text-decoration: none; padding: 8px 12px; border-radius: var(--radius-sm);
+  font-size: .92rem; min-height: var(--target-min); display: inline-flex; align-items: center;
+}
+.topbar nav a:hover { background: rgba(255,255,255,.14); }
+.topbar nav a.active { background: var(--gold); color: var(--ink); font-weight: 700; }
+.topbar__user { font-size: .85rem; opacity: .92; display: flex; align-items: center; gap: 8px; }
+
+/* ---------- Línea dorada decorativa ---------- */
+.gold-line { height: 3px; background: linear-gradient(90deg, var(--gold), var(--gold-soft) 60%, transparent); border: 0; margin: 22px 0; }
+.gold-rule { border: 0; border-top: 1px solid var(--line); margin: 20px 0; }
+
+/* ---------- Pie de página institucional ---------- */
+.footer {
+  background: var(--berry-dark); color: #f4eee9;
+  border-top: 3px solid var(--gold);
+  padding: 22px 0; flex-shrink: 0; font-size: .86rem;
+}
+.footer__inner { display: flex; flex-wrap: wrap; gap: 12px 28px; align-items: center; justify-content: space-between; }
+.footer strong { color: #fff; }
+.footer .pantone { opacity: .7; font-size: .76rem; }
+
+/* ---------- Portada / cierre (formato manual, p.64) ---------- */
+.cover {
+  background:
+    radial-gradient(900px 480px at 78% -10%, rgba(194,153,92,.28), transparent 60%),
+    linear-gradient(135deg, var(--berry) 0%, var(--berry-dark) 100%);
+  color: #fff; border-radius: 16px; padding: 56px 44px; position: relative; overflow: hidden;
+  box-shadow: var(--shadow-lg);
+}
+.cover::before {
+  content: ""; position: absolute; left: 44px; top: 150px; width: 120px; height: 4px;
+  background: var(--gold); border-radius: 2px;
+}
+.cover__kicker { text-transform: uppercase; letter-spacing: 3px; font-size: .78rem; color: var(--gold-soft); margin-bottom: 18px; }
+.cover h1 { color: #fff; font-size: clamp(1.8rem, 4vw, 2.9rem); max-width: 760px; }
+.cover__lead { max-width: 640px; margin-top: 28px; font-size: 1.08rem; opacity: .94; }
+.cover__actions { margin-top: 32px; display: flex; gap: 14px; flex-wrap: wrap; }
+.cover__seal { position: absolute; right: -40px; bottom: -40px; width: 280px; height: 280px;
+  border: 2px solid rgba(194,153,92,.4); border-radius: 50%; }
+.cover__seal::after { content: ""; position: absolute; inset: 26px; border: 1px solid rgba(255,255,255,.12); border-radius: 50%; }
+
+/* ---------- Diapositiva separadora (fondo berry + acentos dorados) ---------- */
+.separator {
+  background: linear-gradient(120deg, var(--berry), var(--berry-dark));
+  color: #fff; border-radius: 14px; padding: 30px 32px; position: relative; overflow: hidden;
+  margin: 26px 0;
+}
+.separator::after { content: ""; position: absolute; right: 0; top: 0; bottom: 0; width: 8px; background: var(--gold); }
+.separator__num { font-size: 2.4rem; font-weight: 800; color: var(--gold-soft); line-height: 1; }
+.separator h2 { color: #fff; margin: 6px 0 4px; }
+.separator p { opacity: .9; margin: 0; max-width: 720px; }
+
+/* ---------- Tarjetas ---------- */
+.card {
+  background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius);
+  padding: 22px; box-shadow: var(--shadow);
+}
+.card--accent { border-top: 4px solid var(--berry); }
+.card--gold { border-top: 4px solid var(--gold); }
+.card h2, .card h3 { margin-top: 0; }
+.grid { display: grid; gap: 18px; }
+.grid-2 { grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
+.grid-3 { grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+.section-title { display: flex; align-items: center; gap: 12px; margin: 28px 0 6px; }
+.section-title::before { content: ""; width: 26px; height: 3px; background: var(--gold); border-radius: 2px; }
+
+/* ---------- Botones (objetivo mínimo WCAG 2.5.8) ---------- */
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  min-height: var(--target-min); padding: 10px 20px; border-radius: var(--radius-sm);
+  font: inherit; font-weight: 600; cursor: pointer; border: 2px solid transparent;
+  text-decoration: none; transition: background .15s, transform .05s;
+}
+.btn:active { transform: translateY(1px); }
+.btn--primary { background: var(--berry); color: #fff; }
+.btn--primary:hover { background: var(--berry-dark); }
+.btn--gold { background: var(--gold); color: var(--ink); }
+.btn--gold:hover { background: var(--gold-dark); color: #fff; }
+.btn--ghost { background: transparent; color: var(--berry); border-color: var(--berry); }
+.btn--ghost:hover { background: var(--berry); color: #fff; }
+.btn--ghost-light { background: #fff; color: var(--berry); border-color: #fff; }
+.btn--lg { font-size: 1.05rem; padding: 14px 28px; }
+.btn:disabled { opacity: .5; cursor: not-allowed; }
+
+/* ---------- Formularios ---------- */
+.field { margin-bottom: 16px; }
+.field label { display: block; font-weight: 600; margin-bottom: 6px; }
+.field .hint { font-size: .82rem; color: var(--ink-soft); margin-top: 4px; }
+input[type=text], input[type=password], input[type=number], input[type=datetime-local],
+textarea, select {
+  width: 100%; padding: 11px 13px; font: inherit; color: var(--ink);
+  background: var(--paper); border: 1.5px solid var(--line); border-radius: var(--radius-sm);
+  min-height: var(--target-min);
+}
+textarea { min-height: 130px; resize: vertical; line-height: 1.6; }
+.token-input { letter-spacing: 3px; font-size: 1.4rem; text-align: center; text-transform: uppercase; font-weight: 700; }
+
+/* ---------- Píldoras / etiquetas ---------- */
+.pill { display: inline-flex; align-items: center; gap: 6px; padding: 3px 11px; border-radius: 999px; font-size: .76rem; font-weight: 700; }
+.pill--berry { background: rgba(151,14,72,.1); color: var(--berry); }
+.pill--gold { background: rgba(194,153,92,.18); color: var(--gold-dark); }
+.pill--ok { background: rgba(46,125,82,.14); color: var(--ok); }
+.pill--warn { background: rgba(184,134,11,.16); color: var(--warn); }
+.pill--muted { background: var(--cream); color: var(--ink-soft); }
+
+/* ---------- Tablas ---------- */
+.table-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: var(--radius); }
+table.data { width: 100%; border-collapse: collapse; background: var(--paper); }
+table.data th { background: var(--berry); color: #fff; text-align: left; padding: 11px 14px; font-size: .85rem; }
+table.data td { padding: 10px 14px; border-top: 1px solid var(--line); font-size: .9rem; vertical-align: top; }
+table.data tr:nth-child(even) td { background: #faf8f5; }
+
+/* ---------- KPIs ---------- */
+.kpi { background: var(--paper); border: 1px solid var(--line); border-left: 5px solid var(--gold); border-radius: var(--radius); padding: 16px 18px; }
+.kpi__value { font-size: 2rem; font-weight: 800; color: var(--berry); line-height: 1; }
+.kpi__label { font-size: .82rem; color: var(--ink-soft); margin-top: 6px; }
+
+/* ---------- Avisos ---------- */
+.notice { border-radius: var(--radius-sm); padding: 12px 16px; margin: 12px 0; font-size: .92rem; border-left: 4px solid; }
+.notice--info { background: #eef4f8; border-color: var(--info); }
+.notice--ok { background: #eef6f0; border-color: var(--ok); }
+.notice--warn { background: #fbf5e7; border-color: var(--warn); }
+.notice--error { background: #fbeeed; border-color: var(--error); color: #7a1a15; }
+.notice--ethics { background: #f7f0f3; border-color: var(--berry); }
+
+/* ---------- Flujo de examen (3 pasos) ---------- */
+.exam-shell { max-width: 820px; margin: 0 auto; }
+.stepper { display: flex; gap: 8px; margin: 6px 0 20px; }
+.stepper__item {
+  flex: 1; text-align: center; padding: 10px; border-radius: var(--radius-sm);
+  background: var(--cream); color: var(--ink-soft); font-weight: 700; font-size: .85rem; border: 2px solid transparent;
+}
+.stepper__item.is-active { background: var(--berry); color: #fff; }
+.stepper__item.is-done { background: rgba(46,125,82,.16); color: var(--ok); }
+.exam-stem { font-size: 1.2rem; font-weight: 600; margin: 8px 0 4px; }
+.exam-context { background: var(--cream); border-left: 4px solid var(--gold); padding: 12px 16px; border-radius: var(--radius-sm); margin: 12px 0; }
+.option-list { list-style: none; padding: 0; margin: 14px 0; display: grid; gap: 10px; }
+.option {
+  display: flex; gap: 12px; align-items: flex-start; padding: 14px 16px; border: 2px solid var(--line);
+  border-radius: var(--radius-sm); cursor: pointer; background: var(--paper); min-height: var(--target-min);
+}
+.option:hover { border-color: var(--gold); }
+.option.is-selected { border-color: var(--berry); background: rgba(151,14,72,.05); box-shadow: inset 0 0 0 1px var(--berry); }
+.option input { margin-top: 3px; width: 20px; height: 20px; accent-color: var(--berry); }
+.exam-meta { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 12px; }
+.timer { font-weight: 800; font-size: 1.1rem; color: var(--berry); font-variant-numeric: tabular-nums; }
+.charcount { font-size: .8rem; color: var(--ink-soft); }
+.progress-bar { height: 8px; background: var(--cream); border-radius: 999px; overflow: hidden; }
+.progress-bar > span { display: block; height: 100%; background: linear-gradient(90deg, var(--berry), var(--gold)); }
+
+/* ---------- Indicador de sincronización (SyncIndicator) ---------- */
+.sync-indicator { display: inline-flex; align-items: center; gap: 7px; font-size: .82rem; font-weight: 600; padding: 5px 12px; border-radius: 999px; background: rgba(255,255,255,.15); }
+.sync-dot { width: 10px; height: 10px; border-radius: 50%; }
+.sync--ok .sync-dot { background: #6ce29a; }
+.sync--pending .sync-dot { background: var(--gold); }
+.sync--error .sync-dot { background: #ff8a80; }
+.sync--offline .sync-dot { background: #ff8a80; }
+
+/* ---------- Lista de definiciones / tarjetas de rol ---------- */
+.role-card { border: 1px solid var(--line); border-radius: var(--radius); padding: 16px; background: var(--paper); }
+.role-card h4 { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.perm-list { margin: 8px 0 0; padding-left: 18px; font-size: .85rem; color: var(--ink-soft); }
+.perm-list li { margin: 2px 0; }
+
+.muted { color: var(--ink-soft); }
+.center { text-align: center; }
+.stack > * + * { margin-top: 14px; }
+.row { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; }
+.spread { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
+code.kbd { background: var(--cream); padding: 2px 7px; border-radius: 4px; font-size: .85em; }
+
+/* Diagrama simple de la máquina de estados */
+.fsm-flow { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.fsm-state { background: var(--cream); border: 1px solid var(--line); border-radius: 999px; padding: 6px 12px; font-size: .78rem; font-weight: 600; }
+.fsm-state.terminal { background: rgba(151,14,72,.1); color: var(--berry); border-color: var(--berry-soft); }
+.fsm-arrow { color: var(--gold-dark); font-weight: 800; }
+
+@media (max-width: 640px) {
+  .cover { padding: 36px 22px; }
+  .topbar nav a { padding: 8px 9px; font-size: .85rem; }
+}
