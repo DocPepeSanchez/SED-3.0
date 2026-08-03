@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0B3D3A" />
+
+  <!-- SEO -->
+  <title>Dr. Henry Dentista | Implantes Dentales en Mérida, Yucatán</title>
+  <meta name="description" content="Implantes dentales, estética dental y salud periodontal en Mérida. Odontología especializada con enfoque estético, funcional y periodontal. Agenda tu valoración por WhatsApp." />
+  <meta name="keywords" content="implantes dentales Mérida, dentista Mérida, estética dental Yucatán, periodoncia, valoración dental" />
+  <meta name="author" content="Dr. Henry Dentista" />
+  <link rel="canonical" href="https://drhenrydentista.com.mx/" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="es_MX" />
+  <meta property="og:title" content="Dr. Henry Dentista | Implantes Dentales en Mérida" />
+  <meta property="og:description" content="Recupera tu sonrisa con tratamientos seguros, funcionales y estéticos. Especialistas en implantes, estética y salud periodontal." />
+  <meta property="og:site_name" content="Dr. Henry Dentista" />
+
+  <!-- Fuentes -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/styles.css" />
+
+  <!-- Datos estructurados (Rich results) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Dentist",
+    "name": "Dr. Henry Dentista",
+    "description": "Odontología especializada en implantes dentales, estética dental y salud periodontal en Mérida, Yucatán.",
+    "url": "https://drhenrydentista.com.mx/",
+    "telephone": "+52-999-000-0000",
+    "priceRange": "$$",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Calle 41 #209 x 50 y 60, Col. Miguel Hidalgo",
+      "addressLocality": "Mérida",
+      "addressRegion": "Yucatán",
+      "postalCode": "97220",
+      "addressCountry": "MX"
+    },
+    "medicalSpecialty": ["Implantology", "CosmeticDentistry", "Periodontics"],
+    "openingHoursSpecification": [
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "09:00", "closes": "19:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "09:00", "closes": "14:00" }
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <!-- ====== BARRA DE ANUNCIO ====== -->
+  <div class="announce" id="announce">
+    <div class="wrap announce__inner">
+      <span class="announce__pulse"></span>
+      <p><strong>Valoración diagnóstica sin costo</strong> este mes · agenda hoy y aparta tu lugar</p>
+      <button class="announce__close" aria-label="Cerrar anuncio" data-close-announce>&times;</button>
+    </div>
+  </div>
+
+  <!-- ====== NAVBAR ====== -->
+  <header class="nav" id="nav">
+    <div class="wrap nav__inner">
+      <a href="#inicio" class="brand" aria-label="Dr. Henry Dentista — inicio">
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" width="30" height="30"><path d="M16 3c-4.5 0-6.5 2.2-9 2.2C4.6 5.2 3 6.9 3 10c0 4.4 1.7 9.6 3.4 13.6C7.8 26.9 9 29 10.7 29c1.9 0 2.2-2.6 3.1-5.1.7-1.9 1.2-2.9 2.2-2.9s1.5 1 2.2 2.9c.9 2.5 1.2 5.1 3.1 5.1 1.7 0 2.9-2.1 4.3-5.4C29.3 19.6 31 14.4 31 10c0-3.1-1.6-4.8-4-4.8-2.5 0-4.5-2.2-9-2.2Z" fill="currentColor"/></svg>
+        </span>
+        <span class="brand__text">Dr. Henry <em>Dentista</em></span>
+      </a>
+
+      <nav class="nav__links" aria-label="Navegación principal">
+        <a href="#servicios">Servicios</a>
+        <a href="#porque">Por qué nosotros</a>
+        <a href="#proceso">Proceso</a>
+        <a href="#casos">Resultados</a>
+        <a href="#faq">Preguntas</a>
+      </nav>
+
+      <div class="nav__cta">
+        <a href="tel:+529990000000" class="btn btn--ghost btn--sm nav__phone">
+          <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.5 15.5 0 006.6 6.6l2.2-2.2a1 1 0 011-.24 11.4 11.4 0 003.6.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1 11.4 11.4 0 00.57 3.6 1 1 0 01-.24 1z"/></svg>
+          Llamar
+        </a>
+        <a href="#agenda" class="btn btn--primary btn--sm">Agendar cita</a>
+      </div>
+
+      <button class="nav__burger" id="burger" aria-label="Abrir menú" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="nav__mobile" id="navMobile">
+      <a href="#servicios">Servicios</a>
+      <a href="#porque">Por qué nosotros</a>
+      <a href="#proceso">Proceso</a>
+      <a href="#casos">Resultados</a>
+      <a href="#faq">Preguntas</a>
+      <a href="#agenda" class="btn btn--primary">Agendar cita</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- ====== HERO ====== -->
+    <section class="hero" id="inicio">
+      <div class="hero__bg" aria-hidden="true">
+        <span class="blob blob--1"></span>
+        <span class="blob blob--2"></span>
+        <span class="grid-lines"></span>
+      </div>
+
+      <div class="wrap hero__grid">
+        <div class="hero__copy">
+          <span class="eyebrow reveal">
+            <span class="dot"></span> Especialistas en implantología · Mérida, Yucatán
+          </span>
+
+          <h1 class="hero__title reveal">
+            Implantes dentales<br>
+            que se ven y se sienten
+            <span class="grad">reales.</span>
+          </h1>
+
+          <p class="hero__lead reveal">
+            Odontología especializada con enfoque <strong>estético, funcional y periodontal</strong>.
+            Recupera tu sonrisa con tratamientos seguros, planeados al detalle y sin dolor.
+          </p>
+
+          <div class="hero__actions reveal">
+            <a href="#agenda" class="btn btn--primary btn--lg">
+              Agenda tu valoración
+              <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <a href="#" class="btn btn--whats btn--lg" data-whatsapp>
+              <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 00-8.6 15l-1.3 4.7 4.8-1.3A10 10 0 1012 2m0 1.8a8.2 8.2 0 11-4.3 15.2l-.3-.2-2.8.8.8-2.8-.2-.3A8.2 8.2 0 0112 3.8m4.7 10.4c-.3-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 01-2-1.2 7.4 7.4 0 01-1.4-1.7c-.1-.3 0-.4.1-.6l.4-.4.3-.5v-.5c0-.1-.6-1.4-.8-2s-.4-.4-.6-.4h-.5a1 1 0 00-.7.3A2.9 2.9 0 006 9.7a5 5 0 001.1 2.7 11.5 11.5 0 004.4 3.9c.6.2 1.1.4 1.5.5.6.2 1.2.2 1.6.1.5-.1 1.5-.6 1.7-1.2s.2-1.1.2-1.2z"/></svg>
+              Escríbenos por WhatsApp
+            </a>
+          </div>
+
+          <ul class="hero__trust reveal">
+            <li><span>4,500<em>+</em></span>sonrisas restauradas</li>
+            <li><span>15<em> años</em></span>de experiencia clínica</li>
+            <li><span>4.9<em>★</em></span>calificación de pacientes</li>
+          </ul>
+        </div>
+
+        <div class="hero__visual reveal">
+          <div class="hero__card hero__card--main">
+            <div class="hero__photo" role="img" aria-label="Paciente sonriendo tras tratamiento dental">
+              <svg class="smile" viewBox="0 0 200 200" aria-hidden="true">
+                <defs><linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#7CE0C3"/><stop offset="1" stop-color="#0B3D3A"/>
+                </linearGradient></defs>
+                <circle cx="100" cy="100" r="92" fill="url(#g1)"/>
+                <path d="M55 118c10 22 30 34 45 34s35-12 45-34c2-4-2-7-6-5-12 6-25 9-39 9s-27-3-39-9c-4-2-8 1-6 5Z" fill="#fff"/>
+                <circle cx="72" cy="82" r="9" fill="#fff"/><circle cx="128" cy="82" r="9" fill="#fff"/>
+              </svg>
+            </div>
+          </div>
+
+          <div class="hero__chip hero__chip--1">
+            <span class="chip__ic">🦷</span>
+            <div><strong>Sin dolor</strong><small>Sedación consciente</small></div>
+          </div>
+          <div class="hero__chip hero__chip--2">
+            <span class="chip__ic">✓</span>
+            <div><strong>Garantía escrita</strong><small>En cada implante</small></div>
+          </div>
+          <div class="hero__chip hero__chip--3">
+            <span class="chip__ic">💳</span>
+            <div><strong>Meses sin intereses</strong><small>Planes a tu medida</small></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====== BARRA DE CONFIANZA ====== -->
+    <section class="marquee" aria-label="Distintivos de la clínica">
+      <div class="marquee__track">
+        <span>Tecnología CBCT 3D</span><span>•</span>
+        <span>Cirugía guiada por computadora</span><span>•</span>
+        <span>Implantes de titanio grado médico</span><span>•</span>
+        <span>Esterilización certificada</span><span>•</span>
+        <span>Planeación digital de sonrisa</span><span>•</span>
+        <span>Tecnología CBCT 3D</span><span>•</span>
+        <span>Cirugía guiada por computadora</span><span>•</span>
+        <span>Implantes de titanio grado médico</span><span>•</span>
+        <span>Esterilización certificada</span><span>•</span>
+        <span>Planeación digital de sonrisa</span><span>•</span>
+      </div>
+    </section>
+
+    <!-- ====== INTRO ====== -->
+    <section class="intro">
+      <div class="wrap intro__grid">
+        <div class="reveal">
+          <span class="section-tag">Odontología con especialistas</span>
+          <h2 class="section-title">No es solo un diente.<br>Es tu forma de <span class="grad">sonreírle a la vida.</span></h2>
+        </div>
+        <div class="intro__text reveal">
+          <p>Cada tratamiento comienza escuchándote. Combinamos diagnóstico por imagen en 3D, planeación digital y manos especializadas para devolverte una sonrisa segura, funcional y estética.</p>
+          <a href="#agenda" class="link-arrow">Conoce tu plan de tratamiento <span>→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====== SERVICIOS ====== -->
+    <section class="services" id="servicios">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <span class="section-tag">Servicios</span>
+          <h2 class="section-title">Tratamientos que transforman</h2>
+          <p class="section-sub">Tres especialidades, un mismo objetivo: tu salud bucal integral.</p>
+        </header>
+
+        <div class="services__grid">
+          <article class="scard reveal">
+            <div class="scard__ic">
+              <svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><path fill="currentColor" d="M12 2c-2.6 0-3.7 1.3-5.2 1.3C5 3.3 4 4.3 4 6.2c0 2.6 1 5.6 2 8 .8 1.9 1.5 3.2 2.5 3.2 1.1 0 1.3-1.5 1.8-3 .4-1.1.7-1.7 1.7-1.7s1.3.6 1.7 1.7c.5 1.5.7 3 1.8 3 1 0 1.7-1.3 2.5-3.2 1-2.4 2-5.4 2-8 0-1.9-1-2.9-2.8-2.9C15.7 3.3 14.6 2 12 2Z"/></svg>
+            </div>
+            <h3>Implantes Dentales</h3>
+            <p>Reemplazo de dientes perdidos con implantes de titanio y cirugía guiada. Recupera masticación, habla y estética como si nunca los hubieras perdido.</p>
+            <ul class="scard__list">
+              <li>Implante unitario y múltiple</li>
+              <li>Carga inmediata (dientes en un día)</li>
+              <li>All-on-4 / All-on-6</li>
+            </ul>
+            <a href="#agenda" class="scard__link">Valorar mi caso →</a>
+          </article>
+
+          <article class="scard scard--feature reveal">
+            <span class="scard__badge">Más solicitado</span>
+            <div class="scard__ic">
+              <svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><path fill="currentColor" d="m12 2 2.4 4.9 5.4.8-3.9 3.8.9 5.4-4.8-2.6-4.8 2.6.9-5.4L4.2 7.7l5.4-.8z"/></svg>
+            </div>
+            <h3>Estética Dental</h3>
+            <p>Diseño digital de sonrisa, carillas, blanqueamiento y resinas de alta estética. Resultados naturales, armónicos con tu rostro.</p>
+            <ul class="scard__list">
+              <li>Diseño digital de sonrisa (DSD)</li>
+              <li>Carillas de porcelana</li>
+              <li>Blanqueamiento profesional</li>
+            </ul>
+            <a href="#agenda" class="scard__link">Diseñar mi sonrisa →</a>
+          </article>
+
+          <article class="scard reveal">
+            <div class="scard__ic">
+              <svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><path fill="currentColor" d="M12 21s-7-4.5-9.3-9.2C1.2 8.5 2.8 5 6.2 5c2 0 3.4 1.2 4.3 2.6l1.5 2.3 1.5-2.3C14.4 6.2 15.8 5 17.8 5c3.4 0 5 3.5 3.5 6.8C19 16.5 12 21 12 21Z"/></svg>
+            </div>
+            <h3>Salud Periodontal</h3>
+            <p>Cuidado especializado de encías: tratamos gingivitis y periodontitis para conservar tus dientes y proteger la base de tu sonrisa.</p>
+            <ul class="scard__list">
+              <li>Limpieza y raspado profundo</li>
+              <li>Tratamiento de encías</li>
+              <li>Injertos y regeneración</li>
+            </ul>
+            <a href="#agenda" class="scard__link">Cuidar mis encías →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====== POR QUÉ NOSOTROS ====== -->
+    <section class="why" id="porque">
+      <div class="wrap why__grid">
+        <div class="why__intro reveal">
+          <span class="section-tag section-tag--light">Por qué elegirnos</span>
+          <h2 class="section-title section-title--light">La diferencia está<br>en cada detalle</h2>
+          <p class="why__lead">No hacemos odontología en serie. Diseñamos cada tratamiento para tu boca, tu ritmo y tu presupuesto.</p>
+          <a href="#agenda" class="btn btn--primary btn--lg">Quiero mi valoración</a>
+        </div>
+
+        <div class="why__cards">
+          <div class="wcard reveal"><span class="wcard__n">01</span><h4>Diagnóstico 3D real</h4><p>Tomografía CBCT para planear tu implante con precisión milimétrica, sin sorpresas.</p></div>
+          <div class="wcard reveal"><span class="wcard__n">02</span><h4>Especialistas, no generalistas</h4><p>Cirugía, estética y periodoncia atendidas por quien domina cada área.</p></div>
+          <div class="wcard reveal"><span class="wcard__n">03</span><h4>Confort ante todo</h4><p>Protocolos de sedación consciente y trato humano para pacientes con miedo al dentista.</p></div>
+          <div class="wcard reveal"><span class="wcard__n">04</span><h4>Precio transparente</h4><p>Presupuesto claro por escrito y meses sin intereses. Sin letras chiquitas.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====== PROCESO ====== -->
+    <section class="process" id="proceso">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <span class="section-tag">Cómo trabajamos</span>
+          <h2 class="section-title">Tu tratamiento en 4 pasos</h2>
+        </header>
+        <ol class="steps">
+          <li class="step reveal"><span class="step__num">1</span><h4>Valoración</h4><p>Escuchamos tu caso, tomamos radiografía 3D y revisamos tu salud bucal.</p></li>
+          <li class="step reveal"><span class="step__num">2</span><h4>Plan digital</h4><p>Diseñamos tu tratamiento y te mostramos el resultado antes de empezar.</p></li>
+          <li class="step reveal"><span class="step__num">3</span><h4>Tratamiento</h4><p>Ejecutamos con cirugía guiada, sin dolor y con seguimiento en cada etapa.</p></li>
+          <li class="step reveal"><span class="step__num">4</span><h4>Sonríe</h4><p>Controles de mantenimiento y garantía para que tu sonrisa dure años.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ====== ANTES / DESPUÉS ====== -->
+    <section class="cases" id="casos">
+      <div class="wrap cases__grid">
+        <div class="cases__copy reveal">
+          <span class="section-tag">Resultados reales</span>
+          <h2 class="section-title">Arrastra y mira<br>la transformación</h2>
+          <p>Resultados naturales, planeados digitalmente. Desliza el control para comparar el antes y el después de un caso de rehabilitación con implantes.</p>
+          <div class="stars" aria-label="Calificación 5 de 5">★★★★★ <span>4.9/5 · +900 reseñas</span></div>
+        </div>
+
+        <div class="ba reveal" id="baSlider">
+          <div class="ba__img ba__after" aria-hidden="true">
+            <div class="ba__label ba__label--after">Después</div>
+          </div>
+          <div class="ba__img ba__before" id="baBefore" aria-hidden="true">
+            <div class="ba__label ba__label--before">Antes</div>
+          </div>
+          <input type="range" min="0" max="100" value="50" class="ba__range" id="baRange" aria-label="Comparar antes y después" />
+          <span class="ba__handle" id="baHandle" aria-hidden="true">⟺</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====== TESTIMONIOS ====== -->
+    <section class="testi">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <span class="section-tag">Lo que dicen nuestros pacientes</span>
+          <h2 class="section-title">Historias que sonríen</h2>
+        </header>
+        <div class="testi__grid">
+          <blockquote class="tcard reveal"><p>"Tenía años sin reírme en fotos. Me pusieron un implante sin dolor y hoy nadie nota la diferencia. El trato es increíble."</p><footer><span class="tcard__av">MG</span><div><strong>María G.</strong><small>Implante unitario</small></div><span class="tcard__stars">★★★★★</span></footer></blockquote>
+          <blockquote class="tcard reveal"><p>"Le tenía pánico al dentista. Aquí me explicaron todo con calma y con sedación no sentí nada. Recomendadísimos."</p><footer><span class="tcard__av">JR</span><div><strong>Jorge R.</strong><small>All-on-4</small></div><span class="tcard__stars">★★★★★</span></footer></blockquote>
+          <blockquote class="tcard reveal"><p>"Mi diseño de sonrisa quedó natural, nada falso. Me dieron facilidades de pago y el presupuesto fue justo lo que dijeron."</p><footer><span class="tcard__av">AL</span><div><strong>Ana L.</strong><small>Carillas + blanqueamiento</small></div><span class="tcard__stars">★★★★★</span></footer></blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====== AGENDA (CTA + FORM) ====== -->
+    <section class="booking" id="agenda">
+      <div class="wrap booking__grid">
+        <div class="booking__copy reveal">
+          <span class="section-tag section-tag--light">Agenda tu valoración</span>
+          <h2 class="section-title section-title--light">Da el primer paso<br>hacia tu nueva sonrisa</h2>
+          <p class="booking__lead">Déjanos tus datos y te contactamos para confirmar tu cita. También puedes escribirnos directo por WhatsApp o llamarnos.</p>
+
+          <ul class="booking__perks">
+            <li><span>✓</span> Valoración diagnóstica sin costo este mes</li>
+            <li><span>✓</span> Respuesta el mismo día</li>
+            <li><span>✓</span> Sin compromiso</li>
+          </ul>
+
+          <div class="booking__alt">
+            <a href="#" class="btn btn--whats btn--lg" data-whatsapp>
+              <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 00-8.6 15l-1.3 4.7 4.8-1.3A10 10 0 1012 2m4.7 12.2c-.3-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 01-2-1.2 7.4 7.4 0 01-1.4-1.7c-.1-.3 0-.4.1-.6l.4-.4.3-.5v-.5c0-.1-.6-1.4-.8-2s-.4-.4-.6-.4h-.5a1 1 0 00-.7.3A2.9 2.9 0 006 9.7a5 5 0 001.1 2.7 11.5 11.5 0 004.4 3.9c.6.2 1.1.4 1.5.5.6.2 1.2.2 1.6.1.5-.1 1.5-.6 1.7-1.2s.2-1.1.2-1.2z"/></svg>
+              WhatsApp directo
+            </a>
+            <a href="tel:+529990000000" class="btn btn--ghost-light btn--lg">Llamar ahora</a>
+          </div>
+        </div>
+
+        <div class="booking__formwrap reveal">
+          <form class="bform" id="bookingForm" novalidate>
+            <h3 class="bform__title">Solicita tu cita</h3>
+
+            <div class="bform__row">
+              <label class="field">
+                <span>Nombre completo *</span>
+                <input type="text" name="nombre" required autocomplete="name" placeholder="Ej. María González" />
+                <em class="field__err">Escribe tu nombre</em>
+              </label>
+            </div>
+
+            <div class="bform__row bform__row--2">
+              <label class="field">
+                <span>WhatsApp / Teléfono *</span>
+                <input type="tel" name="telefono" required inputmode="tel" autocomplete="tel" placeholder="999 123 4567" />
+                <em class="field__err">Teléfono a 10 dígitos</em>
+              </label>
+              <label class="field">
+                <span>Correo (opcional)</span>
+                <input type="email" name="email" autocomplete="email" placeholder="tucorreo@correo.com" />
+                <em class="field__err">Correo no válido</em>
+              </label>
+            </div>
+
+            <div class="bform__row">
+              <label class="field">
+                <span>¿Qué tratamiento te interesa? *</span>
+                <select name="servicio" required>
+                  <option value="">Selecciona una opción</option>
+                  <option>Implantes dentales</option>
+                  <option>Estética dental (carillas, blanqueamiento)</option>
+                  <option>Salud periodontal (encías)</option>
+                  <option>No estoy seguro, quiero valoración</option>
+                </select>
+                <em class="field__err">Elige un tratamiento</em>
+              </label>
+            </div>
+
+            <div class="bform__row bform__row--2">
+              <label class="field">
+                <span>Día que prefieres</span>
+                <input type="date" name="fecha" />
+              </label>
+              <label class="field">
+                <span>Horario</span>
+                <select name="horario">
+                  <option value="">Cualquiera</option>
+                  <option>Mañana (9:00 – 13:00)</option>
+                  <option>Tarde (13:00 – 19:00)</option>
+                  <option>Sábado (9:00 – 14:00)</option>
+                </select>
+              </label>
+            </div>
+
+            <label class="field">
+              <span>Cuéntanos brevemente tu caso (opcional)</span>
+              <textarea name="mensaje" rows="2" placeholder="Ej. Perdí una muela y quiero un implante"></textarea>
+            </label>
+
+            <label class="check">
+              <input type="checkbox" name="acepto" required />
+              <span>Acepto ser contactado y el <a href="#" data-open-privacy>aviso de privacidad</a>. *</span>
+            </label>
+
+            <button type="submit" class="btn btn--primary btn--lg btn--block">
+              Enviar y agendar por WhatsApp
+              <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6 6 6-6 6"/></svg>
+            </button>
+            <p class="bform__note">Al enviar se abrirá WhatsApp con tus datos listos. Respuesta el mismo día.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====== FAQ ====== -->
+    <section class="faq" id="faq">
+      <div class="wrap faq__grid">
+        <header class="reveal">
+          <span class="section-tag">Preguntas frecuentes</span>
+          <h2 class="section-title">Resolvemos tus dudas</h2>
+          <p class="faq__cta">¿No encuentras tu pregunta? <a href="#" data-whatsapp>Escríbenos por WhatsApp →</a></p>
+        </header>
+
+        <div class="acc">
+          <details class="acc__item reveal"><summary>¿Duele colocar un implante dental?<span class="acc__ic"></span></summary><p>No. Usamos anestesia local y, si lo necesitas, sedación consciente. La mayoría de los pacientes reportan menos molestia que una extracción común.</p></details>
+          <details class="acc__item reveal"><summary>¿Cuánto cuesta un implante?<span class="acc__ic"></span></summary><p>Depende de tu caso (número de piezas, injertos, tipo de corona). En tu valoración recibes un presupuesto claro por escrito, con opciones de meses sin intereses.</p></details>
+          <details class="acc__item reveal"><summary>¿Cuánto tiempo tarda el tratamiento?<span class="acc__ic"></span></summary><p>Con carga inmediata puedes salir con dientes el mismo día. En casos que requieren integración ósea, el proceso completo suele tomar de 3 a 6 meses.</p></details>
+          <details class="acc__item reveal"><summary>¿Ofrecen facilidades de pago?<span class="acc__ic"></span></summary><p>Sí. Manejamos pago con tarjeta, meses sin intereses y planes de financiamiento a tu medida.</p></details>
+          <details class="acc__item reveal"><summary>¿Y si tengo miedo al dentista?<span class="acc__ic"></span></summary><p>Nos especializamos en pacientes con ansiedad dental. Vamos a tu ritmo, explicamos todo y ofrecemos sedación consciente para que estés tranquilo.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====== CTA FINAL ====== -->
+    <section class="finalcta">
+      <div class="wrap finalcta__box reveal">
+        <div>
+          <h2>Tu nueva sonrisa empieza hoy</h2>
+          <p>Agenda tu valoración diagnóstica y descubre el plan ideal para ti.</p>
+        </div>
+        <div class="finalcta__btns">
+          <a href="#" class="btn btn--whats btn--lg" data-whatsapp>Agendar por WhatsApp</a>
+          <a href="https://maps.google.com/?q=Calle+41+209+x+50+y+60+Col+Miguel+Hidalgo+Merida+Yucatan" target="_blank" rel="noopener" class="btn btn--ghost-light btn--lg">Cómo llegar</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ====== FOOTER ====== -->
+  <footer class="foot">
+    <div class="wrap foot__grid">
+      <div class="foot__brand">
+        <a href="#inicio" class="brand brand--light">
+          <span class="brand__mark" aria-hidden="true">
+            <svg viewBox="0 0 32 32" width="28" height="28"><path d="M16 3c-4.5 0-6.5 2.2-9 2.2C4.6 5.2 3 6.9 3 10c0 4.4 1.7 9.6 3.4 13.6C7.8 26.9 9 29 10.7 29c1.9 0 2.2-2.6 3.1-5.1.7-1.9 1.2-2.9 2.2-2.9s1.5 1 2.2 2.9c.9 2.5 1.2 5.1 3.1 5.1 1.7 0 2.9-2.1 4.3-5.4C29.3 19.6 31 14.4 31 10c0-3.1-1.6-4.8-4-4.8-2.5 0-4.5-2.2-9-2.2Z" fill="currentColor"/></svg>
+          </span>
+          <span class="brand__text">Dr. Henry <em>Dentista</em></span>
+        </a>
+        <p>Odontología especializada en implantes, estética y salud periodontal en Mérida, Yucatán.</p>
+        <div class="foot__social">
+          <a href="#" aria-label="Facebook">f</a>
+          <a href="#" aria-label="Instagram">ig</a>
+          <a href="#" data-whatsapp aria-label="WhatsApp">wa</a>
+        </div>
+      </div>
+
+      <div class="foot__col">
+        <h5>Servicios</h5>
+        <a href="#servicios">Implantes dentales</a>
+        <a href="#servicios">Estética dental</a>
+        <a href="#servicios">Salud periodontal</a>
+        <a href="#servicios">Diseño de sonrisa</a>
+      </div>
+
+      <div class="foot__col">
+        <h5>Clínica</h5>
+        <a href="#porque">Por qué nosotros</a>
+        <a href="#proceso">Proceso</a>
+        <a href="#casos">Resultados</a>
+        <a href="#faq">Preguntas frecuentes</a>
+      </div>
+
+      <div class="foot__col foot__contact">
+        <h5>Contacto</h5>
+        <p><strong>Dirección</strong><br>Calle 41 #209 x 50 y 60,<br>Col. Miguel Hidalgo, C.P. 97220<br>Mérida, Yucatán</p>
+        <p><strong>Horario</strong><br>Lun–Vie 9:00–19:00 · Sáb 9:00–14:00</p>
+        <a href="tel:+529990000000" class="foot__phone">📞 999 000 0000</a>
+        <a href="https://maps.google.com/?q=Calle+41+209+x+50+y+60+Col+Miguel+Hidalgo+Merida+Yucatan" target="_blank" rel="noopener" class="link-arrow link-arrow--light">Ver en Google Maps <span>→</span></a>
+      </div>
+    </div>
+
+    <div class="foot__bar">
+      <div class="wrap foot__bar-in">
+        <p>© <span id="year"></span> Dr. Henry Dentista · Mérida, Yucatán. Todos los derechos reservados.</p>
+        <div class="foot__legal">
+          <a href="#" data-open-privacy>Aviso de privacidad</a>
+          <a href="#" data-open-cookies>Preferencias de cookies</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ====== FLOTANTES ====== -->
+  <a href="#" class="fab fab--whats" data-whatsapp aria-label="Chatear por WhatsApp">
+    <svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 00-8.6 15l-1.3 4.7 4.8-1.3A10 10 0 1012 2m4.7 12.2c-.3-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 01-2-1.2 7.4 7.4 0 01-1.4-1.7c-.1-.3 0-.4.1-.6l.4-.4.3-.5v-.5c0-.1-.6-1.4-.8-2s-.4-.4-.6-.4h-.5a1 1 0 00-.7.3A2.9 2.9 0 006 9.7a5 5 0 001.1 2.7 11.5 11.5 0 004.4 3.9c.6.2 1.1.4 1.5.5.6.2 1.2.2 1.6.1.5-.1 1.5-.6 1.7-1.2s.2-1.1.2-1.2z"/></svg>
+    <span class="fab__ping"></span>
+  </a>
+  <button class="fab fab--top" id="toTop" aria-label="Volver arriba">↑</button>
+
+  <!-- ====== TOAST ====== -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- ====== COOKIES ====== -->
+  <div class="cookies" id="cookies" hidden>
+    <div class="cookies__box">
+      <p><strong>Usamos cookies</strong> para mejorar tu experiencia y medir el rendimiento del sitio. Puedes aceptarlas, rechazarlas o personalizarlas.</p>
+      <div class="cookies__btns">
+        <button class="btn btn--sm btn--ghost" data-open-cookies>Personalizar</button>
+        <button class="btn btn--sm btn--ghost" data-cookies="reject">Rechazar</button>
+        <button class="btn btn--sm btn--primary" data-cookies="accept">Aceptar</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ====== MODAL PREFERENCIAS ====== -->
+  <div class="modal" id="cookiesModal" hidden>
+    <div class="modal__overlay" data-close-modal></div>
+    <div class="modal__panel" role="dialog" aria-modal="true" aria-labelledby="ckTitle">
+      <button class="modal__close" data-close-modal aria-label="Cerrar">&times;</button>
+      <h3 id="ckTitle">Preferencias de cookies</h3>
+      <div class="ckopt"><div><strong>Necesarias</strong><small>Imprescindibles para el funcionamiento del sitio.</small></div><span class="pill pill--on">Siempre activas</span></div>
+      <label class="ckopt"><div><strong>Funcionales</strong><small>Recuerdan tus preferencias.</small></div><input type="checkbox" data-ck="func" checked></label>
+      <label class="ckopt"><div><strong>Analíticas</strong><small>Nos ayudan a entender el uso del sitio.</small></div><input type="checkbox" data-ck="analytics" checked></label>
+      <label class="ckopt"><div><strong>Publicidad</strong><small>Personalizan anuncios.</small></div><input type="checkbox" data-ck="ads"></label>
+      <div class="modal__actions">
+        <button class="btn btn--ghost" data-cookies="reject">Rechazar todo</button>
+        <button class="btn btn--primary" data-cookies="save">Guardar preferencias</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ====== MODAL PRIVACIDAD ====== -->
+  <div class="modal" id="privacyModal" hidden>
+    <div class="modal__overlay" data-close-modal></div>
+    <div class="modal__panel modal__panel--wide" role="dialog" aria-modal="true" aria-labelledby="pvTitle">
+      <button class="modal__close" data-close-modal aria-label="Cerrar">&times;</button>
+      <h3 id="pvTitle">Aviso de privacidad</h3>
+      <div class="prose">
+        <p>Dr. Henry Dentista, con domicilio en Calle 41 #209 x 50 y 60, Col. Miguel Hidalgo, C.P. 97220, Mérida, Yucatán, es responsable del tratamiento de tus datos personales.</p>
+        <p><strong>Datos que recabamos:</strong> nombre, teléfono, correo electrónico y la información que compartas sobre tu caso, con la finalidad de contactarte y agendar tu cita.</p>
+        <p><strong>Uso:</strong> tus datos se utilizan únicamente para gestionar tu solicitud de valoración y darte seguimiento. No se comparten con terceros con fines comerciales.</p>
+        <p><strong>Derechos ARCO:</strong> puedes solicitar acceso, rectificación, cancelación u oposición al tratamiento de tus datos escribiéndonos por los medios de contacto de este sitio.</p>
+        <p class="prose__muted">Este es un texto de ejemplo; sustitúyelo por tu aviso de privacidad legal definitivo.</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
