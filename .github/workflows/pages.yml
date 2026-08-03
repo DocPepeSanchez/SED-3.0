@@ -4,6 +4,7 @@ on:
   push:
     branches:
       - main
+      - claude/confident-planck-XSSOZ
       - claude/dental-clinic-landing-page-2xugfu
     paths:
       - "landing/**"
