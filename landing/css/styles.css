@@ -346,6 +346,7 @@ button{font-family:inherit;cursor:pointer;border:0;background:none}
 
 /* ---------- Modales ---------- */
 .modal{position:fixed;inset:0;z-index:100;display:grid;place-items:center;padding:1rem}
+.modal[hidden]{display:none}
 .modal__overlay{position:absolute;inset:0;background:rgba(8,46,43,.55);backdrop-filter:blur(4px)}
 .modal__panel{position:relative;background:#fff;border-radius:var(--r-lg);padding:2rem;max-width:440px;width:100%;box-shadow:var(--shadow-lg);animation:pop .3s cubic-bezier(.2,.8,.2,1);max-height:88vh;overflow:auto}
 .modal__panel--wide{max-width:620px}
