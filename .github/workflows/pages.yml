@@ -32,9 +32,6 @@ jobs:
 
       - name: Configure Pages
         uses: actions/configure-pages@v5
-        with:
-          # Activa GitHub Pages automáticamente si aún no lo está
-          enablement: true
 
       # Publica el contenido de landing/ como raíz del sitio
       - name: Upload artifact
